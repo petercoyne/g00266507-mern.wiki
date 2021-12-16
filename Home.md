@@ -25,6 +25,7 @@ The "Add New Product" button on the top navbar can be used to add a new product.
 ![Screenshot of add product](https://github.com/petercoyne/g00266507-mern/raw/master/public/wiki-images/add.png)
 
 The filter bar can be used to filter items based on name or price. Each item in the list can be edited or deleted using the action icons to the right.
+
 ![Screenshot of product filter](https://github.com/petercoyne/g00266507-mern/raw/master/public/wiki-images/filter.png)
 
 When editing a product, the 3d model can be inspected to the right. Click save changes when you are satisfied with your edits.
