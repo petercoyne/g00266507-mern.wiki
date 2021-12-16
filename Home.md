@@ -5,6 +5,7 @@ Garden centre management system.
 * Full CRUD operations
 * Live filter products by name or price
 * 3d models of products using react-three/fiber
+* Custom styling powered by TailwindCSS
 
 ## Installation
 Clone the repo into a directory of your choice and execute the following commands:
